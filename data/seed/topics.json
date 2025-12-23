@@ -1,0 +1,168 @@
+[
+  {
+    "id": "business_license",
+    "name": "Business License",
+    "description": "Obtaining a license to operate a business in DC",
+    "related_agencies": ["dcra", "otr", "dslbd"],
+    "common_questions": [
+      "How do I get a business license in DC?",
+      "What do I need to start a business?",
+      "How much does a business license cost?"
+    ]
+  },
+  {
+    "id": "driver_license",
+    "name": "Driver's License",
+    "description": "Obtaining or renewing a DC driver's license",
+    "related_agencies": ["dmv"],
+    "common_questions": [
+      "How do I get a DC driver's license?",
+      "How do I renew my license?",
+      "What documents do I need for REAL ID?"
+    ]
+  },
+  {
+    "id": "property_tax",
+    "name": "Property Tax",
+    "description": "DC real property taxes and assessments",
+    "related_agencies": ["otr"],
+    "common_questions": [
+      "When are property taxes due?",
+      "How do I appeal my property assessment?",
+      "What tax exemptions are available?"
+    ]
+  },
+  {
+    "id": "building_permit",
+    "name": "Building Permit",
+    "description": "Permits for construction and renovation",
+    "related_agencies": ["dcra", "dcoz"],
+    "common_questions": [
+      "Do I need a permit to renovate?",
+      "How long does permit approval take?",
+      "What requires a building permit?"
+    ]
+  },
+  {
+    "id": "restaurant_opening",
+    "name": "Opening a Restaurant",
+    "description": "Requirements for opening a restaurant in DC",
+    "related_agencies": ["dcra", "doh", "dcra-abra", "fems"],
+    "common_questions": [
+      "How do I open a restaurant in DC?",
+      "What licenses do I need for a restaurant?",
+      "How do I get a liquor license?"
+    ]
+  },
+  {
+    "id": "housing_assistance",
+    "name": "Housing Assistance",
+    "description": "Affordable housing and rental assistance programs",
+    "related_agencies": ["dhcd", "dhs", "ota"],
+    "common_questions": [
+      "How do I apply for housing assistance?",
+      "What is the housing voucher program?",
+      "How do I find affordable housing?"
+    ]
+  },
+  {
+    "id": "tenant_rights",
+    "name": "Tenant Rights",
+    "description": "Rights and protections for DC renters",
+    "related_agencies": ["ota", "dhcd", "ohr"],
+    "common_questions": [
+      "What are my rights as a tenant?",
+      "How do I report a landlord?",
+      "Can my landlord raise my rent?"
+    ]
+  },
+  {
+    "id": "unemployment",
+    "name": "Unemployment Insurance",
+    "description": "Filing for and receiving unemployment benefits",
+    "related_agencies": ["does"],
+    "common_questions": [
+      "How do I file for unemployment?",
+      "What are the eligibility requirements?",
+      "How much will I receive?"
+    ]
+  },
+  {
+    "id": "food_assistance",
+    "name": "Food Assistance (SNAP)",
+    "description": "Food stamps and nutrition assistance",
+    "related_agencies": ["dhs"],
+    "common_questions": [
+      "How do I apply for food stamps?",
+      "What is SNAP?",
+      "Am I eligible for food assistance?"
+    ]
+  },
+  {
+    "id": "vehicle_registration",
+    "name": "Vehicle Registration",
+    "description": "Registering a vehicle in DC",
+    "related_agencies": ["dmv"],
+    "common_questions": [
+      "How do I register my car in DC?",
+      "What documents do I need?",
+      "How much does registration cost?"
+    ]
+  },
+  {
+    "id": "birth_certificate",
+    "name": "Birth Certificate",
+    "description": "Obtaining a birth certificate",
+    "related_agencies": ["doh"],
+    "common_questions": [
+      "How do I get a birth certificate?",
+      "How do I order a copy?",
+      "How long does it take?"
+    ]
+  },
+  {
+    "id": "trash_recycling",
+    "name": "Trash and Recycling",
+    "description": "Trash collection and recycling services",
+    "related_agencies": ["dpw", "dc311"],
+    "common_questions": [
+      "What day is trash pickup?",
+      "How do I dispose of bulk items?",
+      "What can I recycle?"
+    ]
+  },
+  {
+    "id": "parking",
+    "name": "Parking",
+    "description": "Parking permits and regulations",
+    "related_agencies": ["dmv", "dpw", "ddot"],
+    "common_questions": [
+      "How do I get a residential parking permit?",
+      "How do I pay a parking ticket?",
+      "Where can I park?"
+    ]
+  },
+  {
+    "id": "school_enrollment",
+    "name": "School Enrollment",
+    "description": "Enrolling children in DC schools",
+    "related_agencies": ["dcps", "dcps-myschooldc", "osse"],
+    "common_questions": [
+      "How do I enroll my child in school?",
+      "What is the school lottery?",
+      "What documents do I need?"
+    ]
+  },
+  {
+    "id": "311_services",
+    "name": "311 Services",
+    "description": "Reporting issues to DC government",
+    "related_agencies": ["dc311"],
+    "common_questions": [
+      "How do I report a pothole?",
+      "How do I report graffiti?",
+      "How do I report a streetlight outage?"
+    ]
+  }
+]
+

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "svc-business-license",
+    "name": "Basic Business License",
+    "description": "General business license required to operate most businesses in Washington, DC",
+    "owning_agency_id": "dcra",
+    "eligibility_criteria": [
+      "Must have a registered business entity",
+      "Must have a DC business address",
+      "Must meet zoning requirements"
+    ],
+    "required_documents": [
+      "Clean Hands Certificate",
+      "Certificate of Occupancy",
+      "Proof of business address",
+      "EIN or SSN",
+      "Business formation documents"
+    ],
+    "fees": {
+      "application": 70.0,
+      "license": 200.0,
+      "renewal": 200.0
+    },
+    "typical_timeline": "2-4 weeks for standard processing",
+    "submission_channels": ["online", "in_person"],
+    "online_url": "https://dcra.dc.gov/service/basic-business-license"
+  },
+  {
+    "id": "svc-driver-license",
+    "name": "DC Driver's License",
+    "description": "Standard driver's license to operate a motor vehicle in DC",
+    "owning_agency_id": "dmv",
+    "eligibility_criteria": [
+      "Must be at least 16 years old",
+      "Must be a DC resident",
+      "Must pass vision, knowledge, and road tests"
+    ],
+    "required_documents": [
+      "Two proofs of DC residency",
+      "Social Security card",
+      "Proof of identity (passport, birth certificate)",
+      "Current out-of-state license (if transferring)"
+    ],
+    "fees": {
+      "original": 47.0,
+      "renewal": 47.0,
+      "real_id_upgrade": 0.0
+    },
+    "typical_timeline": "Same day for transfers; 2-3 weeks for new licenses",
+    "submission_channels": ["in_person", "online"],
+    "online_url": "https://dmv.dc.gov/service/get-dc-drivers-license"
+  },
+  {
+    "id": "svc-real-id",
+    "name": "REAL ID",
+    "description": "Federally compliant ID required for domestic air travel starting May 2025",
+    "owning_agency_id": "dmv",
+    "eligibility_criteria": [
+      "Must be a DC resident",
+      "Must have valid identity documents"
+    ],
+    "required_documents": [
+      "Proof of identity (passport, birth certificate with raised seal)",
+      "Proof of Social Security Number",
+      "Two proofs of DC residency"
+    ],
+    "fees": {
+      "upgrade": 0.0
+    },
+    "typical_timeline": "Same day at service center",
+    "submission_channels": ["in_person"],
+    "online_url": "https://dmv.dc.gov/service/real-id"
+  },
+  {
+    "id": "svc-vehicle-registration",
+    "name": "Vehicle Registration",
+    "description": "Register a vehicle in Washington, DC",
+    "owning_agency_id": "dmv",
+    "eligibility_criteria": [
+      "Must be a DC resident",
+      "Vehicle must pass inspection",
+      "Must have valid insurance"
+    ],
+    "required_documents": [
+      "Vehicle title or lien release",
+      "Proof of DC insurance",
+      "Proof of DC residency",
+      "Safety inspection certificate"
+    ],
+    "fees": {
+      "registration": 72.0,
+      "title": 26.0,
+      "excise_tax": 0.06
+    },
+    "typical_timeline": "Same day at service center",
+    "submission_channels": ["in_person", "online"],
+    "online_url": "https://dmv.dc.gov/service/register-vehicle"
+  },
+  {
+    "id": "svc-property-tax-payment",
+    "name": "Property Tax Payment",
+    "description": "Pay real property taxes on DC property",
+    "owning_agency_id": "otr",
+    "eligibility_criteria": [
+      "Must own property in DC"
+    ],
+    "required_documents": [
+      "Property address or Square/Suffix/Lot number",
+      "Payment method"
+    ],
+    "fees": {},
+    "typical_timeline": "Immediate for online payments",
+    "submission_channels": ["online", "mail", "in_person"],
+    "online_url": "https://otr.cfo.dc.gov/service/pay-real-property-tax"
+  },
+  {
+    "id": "svc-food-establishment-license",
+    "name": "Food Establishment License",
+    "description": "License to operate a restaurant, food truck, or other food service establishment",
+    "owning_agency_id": "doh",
+    "eligibility_criteria": [
+      "Must have approved facility",
+      "Must have certified food manager",
+      "Must pass health inspection"
+    ],
+    "required_documents": [
+      "Business license",
+      "Food manager certification",
+      "Floor plan",
+      "Menu"
+    ],
+    "fees": {
+      "application": 50.0,
+      "license": 350.0
+    },
+    "typical_timeline": "4-6 weeks after inspection",
+    "submission_channels": ["online", "in_person"],
+    "online_url": "https://dchealth.dc.gov/service/food-establishment-license"
+  },
+  {
+    "id": "svc-building-permit",
+    "name": "Building Permit",
+    "description": "Permit for construction, renovation, or alteration of buildings",
+    "owning_agency_id": "dcra",
+    "eligibility_criteria": [
+      "Must have approved plans",
+      "Must meet building codes",
+      "May require zoning approval"
+    ],
+    "required_documents": [
+      "Architectural drawings",
+      "Structural calculations (if applicable)",
+      "Proof of ownership or authorization",
+      "Contractor license"
+    ],
+    "fees": {
+      "application": 50.0,
+      "permit": "varies by project value"
+    },
+    "typical_timeline": "2-8 weeks depending on project complexity",
+    "submission_channels": ["online", "in_person"],
+    "online_url": "https://dcra.dc.gov/service/building-permit"
+  },
+  {
+    "id": "svc-liquor-license",
+    "name": "Liquor License",
+    "description": "License to sell alcoholic beverages in DC",
+    "owning_agency_id": "dcra-abra",
+    "eligibility_criteria": [
+      "Must be 21 or older",
+      "Must have approved location",
+      "Must complete responsible alcohol training"
+    ],
+    "required_documents": [
+      "Business license",
+      "Lease or deed",
+      "Floor plan",
+      "Menu (for restaurants)",
+      "Background check authorization"
+    ],
+    "fees": {
+      "application": 500.0,
+      "license": "varies by license class"
+    },
+    "typical_timeline": "3-6 months for new licenses",
+    "submission_channels": ["in_person"],
+    "online_url": "https://abra.dc.gov/service/liquor-license-application"
+  },
+  {
+    "id": "svc-residential-parking-permit",
+    "name": "Residential Parking Permit",
+    "description": "Permit to park in residential parking zones",
+    "owning_agency_id": "dmv",
+    "eligibility_criteria": [
+      "Must be a DC resident",
+      "Must have vehicle registered in DC",
+      "Address must be in RPP zone"
+    ],
+    "required_documents": [
+      "Vehicle registration",
+      "Proof of DC residency"
+    ],
+    "fees": {
+      "permit": 50.0
+    },
+    "typical_timeline": "Same day online or at service center",
+    "submission_channels": ["online", "in_person"],
+    "online_url": "https://dmv.dc.gov/service/residential-parking-permit"
+  },
+  {
+    "id": "svc-birth-certificate",
+    "name": "Birth Certificate",
+    "description": "Obtain a certified copy of a DC birth certificate",
+    "owning_agency_id": "doh",
+    "eligibility_criteria": [
+      "Must be the person named, parent, or legal representative",
+      "Must have valid ID"
+    ],
+    "required_documents": [
+      "Government-issued ID",
+      "Proof of relationship (if not self)"
+    ],
+    "fees": {
+      "certificate": 23.0
+    },
+    "typical_timeline": "Same day in person; 2-3 weeks by mail",
+    "submission_channels": ["online", "in_person", "mail"],
+    "online_url": "https://dchealth.dc.gov/service/birth-certificate"
+  }
+]
+
